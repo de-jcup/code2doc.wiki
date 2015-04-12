@@ -1,4 +1,4 @@
-Welcome to the code2doc wiki!
+# Welcome to the code2doc wiki!
 
 
 Documentation (created by code2doc) can be found at:
